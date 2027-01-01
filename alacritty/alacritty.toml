@@ -1,0 +1,61 @@
+[cursor]
+style = "Beam"
+
+[env]
+TERM = "xterm-256color"
+WINIT_X11_SCALE_FACTOR = "1.0"
+
+[font]
+size = 17.0
+
+[font.bold]
+#family = "FantasqueSansM Nerd Font Mono"
+#family = "VictorMono Nerd Font"
+#family = "MesloLGS Nerd Font Mono"
+family = "CaskaydiaMono Nerd Font Mono"
+#family = "RecMonoLinear Nerd Font"
+#family = "FiraMono Nerd Font"
+#family = "DejaVuSansM Nerd Font Mono"
+#family = "Hack Nerd Font Mono"
+style = "Bold"
+
+[font.bold_italic]
+#family = "DejaVuSansM Nerd Font Mono"
+family = "VictorMono Nerd Font"
+style = "Bold Oblique"
+
+[font.glyph_offset]
+x = 0
+y = 0
+
+[font.italic]
+#family = "DejaVuSansM Nerd Font Mono"
+family = "VictorMono Nerd Font"
+style = "Oblique"
+
+[font.normal]
+#family = "MesloLGS Nerd Font Mono"
+#family = "DejaVuSansM Nerd Font Mono"
+#family = "Hack Nerd Font Mono"
+family = "FiraMono Nerd Font"
+#family = "CaskaydiaMono Nerd Font Mono"
+#family = "RecMonoLinear Nerd Font"
+#family = "VictorMono Nerd Font"
+#family = "FantasqueSansM Nerd Font Mono"
+style = "Regular"
+
+[font.offset]
+x = 0
+y = 0
+
+[window]
+dynamic_padding = true
+
+[window.padding]
+x = 2
+y = 2
+
+[general]
+import = [
+    "~/.config/alacritty/themes/themes/duskfox.toml"
+]

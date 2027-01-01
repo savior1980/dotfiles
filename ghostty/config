@@ -1,0 +1,59 @@
+# ghostty +show-config --default --docs
+# ghostty +list-themes
+
+# Font
+freetype-load-flags            = no-hinting
+freetype-load-flags            = no-force-autohint
+
+font-family                    = CaskaydiaCove Nerd Font Propo
+adjust-cell-height             = 20%
+#font-family                    = SF Mono Nerd Font
+#font-family                    = RecMonoCasual Nerd Font Propo
+#font-family                     = VictorMono Nerd Font
+#font-family-bold               = Inconsolata Regular ExtraBold #VictorMono NFM Bold
+#font-family                    = Iosevka Custom
+#window-title-font-family       = Iosevka Custom
+
+font-feature                   = calt
+font-feature                   = dlig
+font-feature                   = ss05
+
+font-thicken                   = true
+font-size                      = 14
+window-inherit-font-size       = true
+
+# Look and Feel
+adjust-cursor-thickness        = 3
+adjust-underline-position      = 3
+bold-is-bright                 = true
+link-url                       = true
+macos-titlebar-proxy-icon      = hidden
+macos-titlebar-style           = tabs
+mouse-hide-while-typing        = true
+theme                          = dark:tokyonight_night,light:tokyonight_storm
+window-vsync                   = true
+
+# Other
+clipboard-paste-protection     = true
+clipboard-trim-trailing-spaces = true
+copy-on-select                 = true
+macos-auto-secure-input        = true
+macos-secure-input-indication  = true
+quit-after-last-window-closed  = false
+scrollback-limit               = 4200
+shell-integration              = zsh
+shell-integration-features     = no-cursor,sudo,title
+
+# Key bindings
+keybind                        = ctrl+h=goto_split:left
+keybind                        = ctrl+j=goto_split:bottom
+keybind                        = ctrl+k=goto_split:top
+keybind                        = ctrl+l=goto_split:right
+keybind                        = ctrl+shift+h=new_split:left
+keybind                        = ctrl+shift+j=new_split:down
+keybind                        = ctrl+shift+k=new_split:up
+keybind                        = ctrl+shift+l=new_split:right
+keybind                        = super+shift+enter=new_split:auto
+keybind                        = super+shift+i=inspector:toggle
+keybind                        = super+shift+r=reload_config
+keybind                        = super+t=new_tab

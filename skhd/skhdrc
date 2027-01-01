@@ -1,0 +1,93 @@
+# Navigation
+ctrl + alt - left : yabai -m window --focus west
+#alt - h : yabai-stack-navigator --prev
+ctrl + alt - down : yabai-stack-navigator --prev #yabai -m window --focus south
+ctrl + alt - up : yabai-stack-navigator --next #yabai -m window --focus north
+#alt - i : yabai-stack-navigator --next
+ctrl + alt - right : yabai -m window --focus east
+
+#Moving to other display
+
+ctrl + alt - 0 : yabai -m display --focus east
+ctrl + alt - 9 : yabai -m display --focus west
+
+# Moving windows
+ctrl + alt - h : yabai -m window --warp west
+ctrl + alt - n : yabai -m window --warp south
+ctrl + alt - e : yabai -m window --warp north
+ctrl + alt - i : yabai -m window --warp east
+
+# Make fullscreen
+ctrl + alt - f : yabai -m window --toggle zoom-fullscreen
+
+# Float and center window
+ctrl + alt - c : yabai -m window --toggle float;\
+                yabai -m window --grid 4:4:1:1:2:2
+
+# Resize windows
+ctrl + alt + cmd - left : \
+    yabai -m window --resize left:-100:0 ; \
+    yabai -m window --resize right:-100:0
+
+ctrl + alt + cmd - down : \
+    yabai -m window --resize bottom:0:100 ; \
+    yabai -m window --resize top:0:100
+
+ctrl + alt + cmd - up : \
+    yabai -m window --resize top:0:-100 ; \
+    yabai -m window --resize bottom:0:-100
+
+ctrl + alt + cmd - right : \
+    yabai -m window --resize right:100:0 ; \
+    yabai -m window --resize left:100:0
+ 
+# Move window to another space (does not work...)
+shift + cmd - n : yabai -m space --create;\
+                 index="$(yabai -m query --spaces --display | jq 'map(select(."native-fullscreen" == 0))[-1].index')"; \
+                 yabai -m window --space "${index}";\
+                 yabai -m space --focus "${index}"
+shift + cmd - e : yabai -m space --create;\
+                  index="$(yabai -m query --spaces --display | jq 'map(select(."native-fullscreen" == 0))[-1].index')"; \
+                  yabai -m window --space "${index}"
+
+
+# Set insertion point for focused container
+shift + ctrl + alt - h : yabai -m window --insert west
+shift + ctrl + alt - n : yabai -m window --insert south
+shift + ctrl + alt - e : yabai -m window --insert north
+shift + ctrl + alt - i : yabai -m window --insert east
+
+# Float / Unfloat window
+ctrl + alt - space : yabai -m window --toggle float
+
+# Move focus container to workspace
+shift + alt - 1 : yabai -m window --space 1
+shift + alt - 2 : yabai -m window --space 2
+shift + alt - 3 : yabai -m window --space 3
+shift + alt - 4 : yabai -m window --space 4
+shift + alt - 5 : yabai -m window --space 5
+
+# Change desktop
+shift + ctrl - 1 : yabai -m space --focus 1
+shift + ctrl - 2 : yabai -m space --focus 2
+shift + ctrl - 3 : yabai -m space --focus 3
+shift + ctrl - 4 : yabai -m space --focus 4
+shift + ctrl - 5 : yabai -m space --focus 5
+
+# Stacks
+# Focus window up/down in stack
+ctrl - n : yabai -m window --focus stack.next
+ctrl - p : yabai -m window --focus stack.prev
+
+# Add the active window  to the window or stack to the {direction}
+# Note that this only works when the active window does *not* already belong to a stack
+cmd + alt - left  : yabai -m window west --stack $(yabai -m query --windows --window | jq -r '.id')
+cmd + alt - down  : yabai -m window south --stack $(yabai -m query --windows --window | jq -r '.id')
+cmd + alt - up    : yabai -m window north --stack $(yabai -m query --windows --window | jq -r '.id')
+cmd + alt - right : yabai -m window east --stack $(yabai -m query --windows --window | jq -r '.id')
+
+# Does not work
+shift + alt - b :  hs -c 'stackline.config:toggle("appearance.showIcons")'
+
+
+cmd + shift - return : open /Applications/MailMate.app

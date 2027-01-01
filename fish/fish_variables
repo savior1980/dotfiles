@@ -1,0 +1,6 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export XDG_CONFIG_HOME:/Users/salvacastro/\x2econfig
+SETUVAR __fish_initialized:4300
+SETUVAR _fisher_plugins:jorgebucaran/fisher\x1epatrickf1/fzf\x2efish
+SETUVAR fish_user_paths:/opt/homebrew/sbin\x1e/opt/homebrew/opt/ruby/bin\x1e/Users/salvacastro/\x2ebun/bin\x1e/Users/salvacastro/\x2ecargo/bin\x1e/opt/homebrew/bin
