@@ -20,3 +20,4 @@
 !/Brewfile
 .DS_Store
 fish/secrets.fish
+helix/runtime/
